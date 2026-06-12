@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-* 🎓 BCA Student (CGPA: 8.40)
+* 🎓 BCA 2026
 * 🌱 Currently learning Data Structures & Algorithms with Java
 * 💻 MERN Stack Developer
 * 🔭 Building full-stack web applications and AI-powered solutions
