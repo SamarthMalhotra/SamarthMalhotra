@@ -37,19 +37,19 @@ Git • GitHub • Postman • VS Code • GitHub Actions
 ## 🚀 Featured Projects
 
 ### AI Chatbot
-
+**Live : https://productive-ai-frontend.onrender.com
 * MERN Stack + Google Gemini API
 * TypeScript-based frontend
 * CI/CD with GitHub Actions
 
-### AI-Based Customer Complaint Management System
-
+### AI-Based Customer Complaint Management System**
+**Live : https://ai-complain-manager-frontend.onrender.com
 * AI-powered complaint handling
 * REST API architecture
 * Automated deployment pipeline
 
 ### Wanderlust
-
+**Live : https://wanderlust-major-project-8n6g.onrender.com/listings
 * Full-stack travel accommodation platform
 * Mapbox integration
 * MongoDB database
