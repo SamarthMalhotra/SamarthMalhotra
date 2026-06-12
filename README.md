@@ -1,6 +1,6 @@
 # Hi 👋, I'm Samarth Malhotra
 
-### Full-Stack Developer | Java Enthusiast | Problem Solver
+### Full-Stack Developer | JavaScript Enthusiast | Problem Solver
 
 🚀 Passionate about building scalable web applications and solving real-world problems through technology.
 
